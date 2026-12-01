@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,55:FF7A1A,100:FFB27A&height=150&section=header&animation=fadeIn" alt="" width="100%" />
 
 <a href="https://buildplansandestimates.com/">
-  <img src="assets/logo.png" alt="Build Plans & Estimates logo" width="340" />
+  <img src="assets/logo.png" alt="Build Plans And Estimates" width="340" />
 </a>
 
 <h3>Construction Estimating &nbsp;•&nbsp; Quantity Takeoffs &nbsp;•&nbsp; Project Cost Analysis</h3>
